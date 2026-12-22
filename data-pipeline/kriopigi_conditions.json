@@ -4,7 +4,7 @@
     "latitude": 40.046,
     "longitude": 23.48
   },
-  "generated_at_utc": "2026-12-22T01:27:53.325404+00:00",
+  "generated_at_utc": "2026-12-22T08:57:11.944757+00:00",
   "marine": {
     "marine_model_grid": {
       "latitude": 40.0625,
@@ -12,37 +12,37 @@
     },
     "sea_temperature_c": 16.5,
     "current": {
-      "speed_m_s": 0.1395,
-      "speed_cm_s": 14.0,
-      "toward_degrees": 355,
+      "speed_m_s": 0.1191,
+      "speed_cm_s": 11.9,
+      "toward_degrees": 3,
       "toward": "N",
-      "model_time": "2026-12-22T01:15:00.000000000"
+      "model_time": "2026-12-22T08:45:00.000000000"
     },
     "waves": {
-      "significant_height_m": 0.89,
-      "mean_period_s": 3.0,
-      "from_degrees": 139,
+      "significant_height_m": 0.56,
+      "mean_period_s": 3.3,
+      "from_degrees": 132,
       "from": "SE",
-      "model_time": "2026-12-22T01:00:00.000000000"
+      "model_time": "2026-12-22T08:00:00.000000000"
     },
-    "temperature_model_time": "2026-12-22T01:00:00.000000000"
+    "temperature_model_time": "2026-12-22T08:00:00.000000000"
   },
   "weather": {
     "weather_model_grid": {
       "latitude": 40.064465,
       "longitude": 23.457668
     },
-    "forecast_time_local": "2026-12-22T03:00",
-    "air_temperature_c": 14.9,
-    "apparent_temperature_c": 12.7,
-    "cloud_cover_percent": 100,
-    "precipitation_mm": 0.2,
-    "weather": "Overcast",
-    "atmospheric_visibility_km": 14.7,
+    "forecast_time_local": "2026-12-22T11:00",
+    "air_temperature_c": 16.6,
+    "apparent_temperature_c": 15.2,
+    "cloud_cover_percent": 0,
+    "precipitation_mm": 0.0,
+    "weather": "Clear sky",
+    "atmospheric_visibility_km": 38.7,
     "wind": {
-      "speed_m_s": 5.1,
-      "gust_m_s": 8.2,
-      "from_degrees": 196,
+      "speed_m_s": 4.03,
+      "gust_m_s": 6.6,
+      "from_degrees": 194,
       "from": "S"
     }
   },
